@@ -1,3 +1,2 @@
-# Replace with the exact versions printed at the top of the Colab notebook
-fastai
+fastai==2.8.12
 gradio
